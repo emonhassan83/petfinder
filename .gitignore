@@ -15,7 +15,6 @@ node_modules/
 # ------------------------------------------------------------------------------
 # Environment Variables & Secrets
 # ------------------------------------------------------------------------------
-.env
 .env*.local
 .env.development.local
 .env.test.local
@@ -85,7 +84,6 @@ Thumbs.db
 
 # IDE & Editor Settings
 .idea/
-.vscode/
 *.sublime-project
 *.sublime-workspace
 *.suo
@@ -111,3 +109,4 @@ branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
 api.js
+config.bat
